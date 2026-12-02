@@ -1,0 +1,8 @@
+langchain
+langgraph
+dotenv
+groq
+langchain-groq
+pydantic
+langchain-huggingface
+sentence-transformers
