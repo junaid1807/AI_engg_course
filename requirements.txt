@@ -6,3 +6,6 @@ langchain-groq
 pydantic
 langchain-huggingface
 sentence-transformers
+python-dotenv
+langchain-google_genai
+langchain-tavily
